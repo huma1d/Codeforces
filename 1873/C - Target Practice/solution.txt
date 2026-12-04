@@ -1,0 +1,95 @@
+t = int(input())
+for _ in range(t):
+    a = input()
+    b = input()
+    c = input()
+    j = input()
+    d = input()
+    e = input()
+    f = input()
+    g = input()
+    h = input()
+    k = input()
+    x = 0
+    for i1 in range(10):
+        if a[i1]=="X":
+            x+=1
+        if k[i1]=="X":
+            x+=1
+        if i1>0 and i1<9:
+            if b[i1]=="X":
+                x+=2
+        elif b[i1]=="X":
+            x+=1
+        if i1>0 and i1<9:
+            if h[i1]=="X":
+                x+=2
+        elif h[i1]=="X":
+            x+=1
+        if i1>1 and i1<8:
+            if c[i1]=="X":
+                x+=3
+        elif i1==1 or i1==8:
+            if c[i1]=="X":
+                x+=2
+        elif c[i1]=="X":
+            x+=1
+        if i1>1 and i1<8:
+            if g[i1]=="X":
+                x+=3
+        elif i1==1 or i1==8:
+            if g[i1]=="X":
+                x+=2
+        elif g[i1]=="X":
+            x+=1
+        if i1>2 and i1<7:
+            if j[i1]=="X":
+                x+=4
+        elif i1==2 or i1==7:
+            if j[i1]=="X":
+                x+=3
+        elif i1==1 or i1==8:
+            if j[i1]=="X":
+                x+=2
+        elif j[i1]=="X":
+            x+=1
+        if i1>2 and i1<7:
+            if f[i1]=="X":
+                x+=4
+        elif i1==2 or i1==7:
+            if f[i1]=="X":
+                x+=3
+        elif i1==1 or i1==8:
+            if f[i1]=="X":
+                x+=2
+        elif f[i1]=="X":
+            x+=1
+        if i1>3 and i1<6:
+            if d[i1]=="X":
+                x+=5
+        elif i1==3 or i1==6:
+            if d[i1]=="X":
+                x+=4
+        elif i1==2 or i1==7:
+            if d[i1]=="X":
+                x+=3
+        elif i1==1 or i1==8:
+            if d[i1]=="X":
+                x+=2
+        elif d[i1]=="X":
+            x+=1
+        if i1>3 and i1<6:
+            if e[i1]=="X":
+                x+=5
+        elif i1==3 or i1==6:
+            if e[i1]=="X":
+                x+=4
+        elif i1==2 or i1==7:
+            if e[i1]=="X":
+                x+=3
+        elif i1==1 or i1==8:
+            if e[i1]=="X":
+                x+=2
+        elif e[i1]=="X":
+            x+=1
+    print(x)
