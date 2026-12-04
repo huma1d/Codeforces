@@ -1,0 +1,14 @@
+t=int(input())
+for _ in range(t):
+    a,b=map(int,input().split())
+    c,d=map(int,input().split())
+    if a<b and a<c and c<d and b<d:
+        print("Yes")
+    elif c<a and c<d and d<b and a<b:
+        print("Yes")
+    elif d<b and d<c and b<a and c<a:
+        print("Yes")
+    elif b<d and b<a and a<c and d<c:
+        print("Yes")
+    else:
+        print("No")
