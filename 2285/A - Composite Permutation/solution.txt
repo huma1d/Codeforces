@@ -1,0 +1,15 @@
+t = int(input())
+for _ in range(t):
+    n = int(input())
+    a = []
+    if n <= 3:
+        print(-1)
+    else:
+        a.append(4)
+        a.append(3)
+        a.append(2)
+        a.append(1)
+        for i in range(5,n+1):
+            a.append(i)
+        print(*a)
+        
