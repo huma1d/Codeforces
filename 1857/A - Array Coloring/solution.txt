@@ -1,0 +1,22 @@
+t=int(input())
+for _ in range(t):
+    o=0
+    e=0
+    n=int(input())
+    l=list(map(int,input().split()))
+    for i in range(n):
+        if l[i]%2==0:
+            e+=1
+        else:
+            o+=1
+    if o==0 and e>0:
+        print("YES")
+    elif e==0 and (o>0 and o%2==0):
+        print("YES")
+    elif o%2==0:
+        print("YES")
+    else:
+        print("NO")
+    
+    
+    
