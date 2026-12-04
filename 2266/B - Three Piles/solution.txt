@@ -1,0 +1,7 @@
+t = int(input())
+for _ in range(t):
+    a1,a2,a3 = map(int, input().split())
+    if a1 >= a2:
+        print(a3 + a1 - a2)
+    else:
+        print(max(a3+a1-a2,a2-a1))
