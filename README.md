@@ -6,20 +6,20 @@
 
 | Total Problems | Topics |
 |---|---|
-| 14 | 11 |
+| 15 | 11 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [binary search](#binary-search) (1)
-- [brute force](#brute-force) (2)
-- [constructive algorithms](#constructive-algorithms) (2)
+- [brute force](#brute-force) (3)
+- [constructive algorithms](#constructive-algorithms) (3)
 - [dp](#dp) (1)
 - [geometry](#geometry) (2)
 - [greedy](#greedy) (4)
-- [implementation](#implementation) (5)
-- [math](#math) (11)
+- [implementation](#implementation) (6)
+- [math](#math) (12)
 - [sortings](#sortings) (2)
 - [strings](#strings) (2)
 - [ternary search](#ternary-search) (1)
@@ -36,6 +36,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.cpp) |
 | 1986A | [X Axis](https://codeforces.com/contest/1986/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/1986/A%20-%20X%20Axis/solution.py) |
 | 2008A | [Sakurako's Exam](https://codeforces.com/contest/2008/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2008/A%20-%20Sakurako's%20Exam/solution.py) |
 
@@ -43,6 +44,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.cpp) |
 | 2008A | [Sakurako's Exam](https://codeforces.com/contest/2008/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2008/A%20-%20Sakurako's%20Exam/solution.py) |
 | 2033A | [Sakurako and Kosuke](https://codeforces.com/contest/2033/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2033/A%20-%20Sakurako%20and%20Kosuke/solution.py) |
 
@@ -73,6 +75,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.txt) |
+| 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.cpp) |
 | 2000A | [Primary Task](https://codeforces.com/contest/2000/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2000/A%20-%20Primary%20Task/solution.py) |
 | 2033A | [Sakurako and Kosuke](https://codeforces.com/contest/2033/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2033/A%20-%20Sakurako%20and%20Kosuke/solution.py) |
 | 2072A | [New World, New Me, New Array](https://codeforces.com/contest/2072/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2072/A%20-%20New%20World%2C%20New%20Me%2C%20New%20Array/solution.py) |
@@ -83,6 +86,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 124A | [The number of positions](https://codeforces.com/contest/124/problem/A) | 1000 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/124/A%20-%20The%20number%20of%20positions/solution.py) |
+| 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.cpp) |
 | 1729A | [Two Elevators](https://codeforces.com/contest/1729/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/1729/A%20-%20Two%20Elevators/solution.py) |
 | 1955A | [Yogurt Sale](https://codeforces.com/contest/1955/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/1955/A%20-%20Yogurt%20Sale/solution.py) |
 | 1974A | [Phone Desktop](https://codeforces.com/contest/1974/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/1974/A%20-%20Phone%20Desktop/solution.py) |
