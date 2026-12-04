@@ -1,0 +1,6 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    s=str(n)
+    a=n-10**(len(s)-1)
+    print(a)
