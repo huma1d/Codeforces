@@ -1,0 +1,12 @@
+n=int(input())
+c=1
+d=0
+for i in range(n):
+    z=int(input())
+    if i==0:
+        d=z
+    else:
+        if d!=z:
+            c+=1
+    d=z
+print(c)
