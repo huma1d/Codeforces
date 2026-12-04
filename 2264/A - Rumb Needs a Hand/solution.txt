@@ -1,0 +1,21 @@
+t = int(input())
+for _ in range(t):
+    n = int(input())
+    arr = list(map(int, input().split()))
+    b = []
+    c = []
+    for i in range(n):
+        if arr[i] != i + 1:
+            b.append(arr[i])
+    x = len(b)
+    for j in range(n):
+        if arr[j] == j + 1:
+            c.append(arr[j])
+        else:
+            c.append(b[x - 1])
+            x -= 1
+    arr.sort()
+    if c == arr:
+        print("YES")
+    else:
+        print("NO")
