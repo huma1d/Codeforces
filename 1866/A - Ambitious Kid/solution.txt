@@ -1,0 +1,10 @@
+n=int(input())
+l=list(map(int,input().split()))
+s=1000000
+for i in range(len(l)):
+    if abs(l[i])<abs(s):
+        s=abs(l[i])
+if s!=0:
+    print(abs(s))
+else:
+    print("0")
