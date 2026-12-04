@@ -1,0 +1,19 @@
+t=int(input())
+for _ in range(t):
+    a = int(input())
+    s = input()
+    x = 0
+    c = 0
+    z=0
+    for i in range(len(s)):
+        if s[i] == ".":
+            z+=1
+            x += 1
+        else:
+            c = max(x, c)
+            x = 0
+    c = max(c, x)
+    if c<=2:
+        print(z)
+    else:
+        print(2)
