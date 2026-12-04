@@ -6,24 +6,27 @@
 
 | Total Problems | Topics |
 |---|---|
-| 28 | 12 |
+| 60 | 15 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [binary search](#binary-search) (1)
-- [brute force](#brute-force) (6)
-- [constructive algorithms](#constructive-algorithms) (5)
+- [brute force](#brute-force) (9)
+- [constructive algorithms](#constructive-algorithms) (13)
+- [data structures](#data-structures) (1)
 - [dp](#dp) (1)
+- [games](#games) (3)
 - [geometry](#geometry) (3)
-- [greedy](#greedy) (5)
-- [implementation](#implementation) (15)
-- [math](#math) (17)
-- [number theory](#number-theory) (2)
-- [sortings](#sortings) (3)
-- [strings](#strings) (4)
+- [greedy](#greedy) (17)
+- [implementation](#implementation) (23)
+- [math](#math) (37)
+- [number theory](#number-theory) (6)
+- [sortings](#sortings) (7)
+- [strings](#strings) (6)
 - [ternary search](#ternary-search) (1)
+- [two pointers](#two-pointers) (1)
 
 ---
 
@@ -40,6 +43,9 @@
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/4/A%20-%20Watermelon/solution.py) |
 | 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.cpp) |
 | 1772B | [Matrix Rotation](https://codeforces.com/contest/1772/problem/B) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1772/B%20-%20Matrix%20Rotation/solution.txt) |
+| 1853A | [Desorting](https://codeforces.com/contest/1853/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1853/A%20-%20Desorting/solution.txt) |
+| 1881A | [Don't Try to Count](https://codeforces.com/contest/1881/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1881/A%20-%20Don't%20Try%20to%20Count/solution.txt) |
+| 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.txt) |
 | 1968A | [Maximize?](https://codeforces.com/contest/1968/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1968/A%20-%20Maximize%3F/solution.txt) |
 | 1986A | [X Axis](https://codeforces.com/contest/1986/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/1986/A%20-%20X%20Axis/solution.py) |
 | 2008A | [Sakurako's Exam](https://codeforces.com/contest/2008/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2008/A%20-%20Sakurako's%20Exam/solution.py) |
@@ -51,14 +57,36 @@
 | 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.txt) |
 | 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.cpp) |
 | 1702A | [Round Down the Price](https://codeforces.com/contest/1702/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1702/A%20-%20Round%20Down%20the%20Price/solution.txt) |
+| 1837A | [Grasshopper on a Line](https://codeforces.com/contest/1837/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1837/A%20-%20Grasshopper%20on%20a%20Line/solution.txt) |
+| 1845A | [Forbidden Integer](https://codeforces.com/contest/1845/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1845/A%20-%20Forbidden%20Integer/solution.txt) |
+| 1859A | [United We Stand](https://codeforces.com/contest/1859/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1859/A%20-%20United%20We%20Stand/solution.txt) |
+| 1862B | [Sequence Game](https://codeforces.com/contest/1862/problem/B) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1862/B%20-%20Sequence%20Game/solution.txt) |
+| 1890A | [Doremy's Paint 3](https://codeforces.com/contest/1890/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1890/A%20-%20Doremy's%20Paint%203/solution.txt) |
+| 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.txt) |
 | 2008A | [Sakurako's Exam](https://codeforces.com/contest/2008/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2008/A%20-%20Sakurako's%20Exam/solution.py) |
 | 2033A | [Sakurako and Kosuke](https://codeforces.com/contest/2033/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2033/A%20-%20Sakurako%20and%20Kosuke/solution.py) |
+| 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.txt) |
+| 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.txt) |
+
+### data structures
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2275B | [Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2275/B%20-%20Did%20Not%20Go%20to%20Print/solution.txt) |
 
 ### dp
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.txt) |
+
+### games
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1858A | [Buttons](https://codeforces.com/contest/1858/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1858/A%20-%20Buttons/solution.cpp) |
+| 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.txt) |
+| 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2266/B%20-%20Three%20Piles/solution.txt) |
 
 ### geometry
 
@@ -72,11 +100,23 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1472A | [Cards for Friends](https://codeforces.com/contest/1472/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1472/A%20-%20Cards%20for%20Friends/solution.cpp) |
+| 1834A | [Unit Array](https://codeforces.com/contest/1834/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1834/A%20-%20Unit%20Array/solution.txt) |
+| 1853A | [Desorting](https://codeforces.com/contest/1853/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1853/A%20-%20Desorting/solution.txt) |
+| 1857A | [Array Coloring](https://codeforces.com/contest/1857/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1857/A%20-%20Array%20Coloring/solution.txt) |
+| 1858A | [Buttons](https://codeforces.com/contest/1858/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1858/A%20-%20Buttons/solution.cpp) |
+| 1878A | [How Much Does Daytona Cost?](https://codeforces.com/contest/1878/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1878/A%20-%20How%20Much%20Does%20Daytona%20Cost%3F/solution.txt) |
+| 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.txt) |
+| 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1901/A%20-%20Line%20Trip/solution.txt) |
+| 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.txt) |
 | 1974A | [Phone Desktop](https://codeforces.com/contest/1974/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/1974/A%20-%20Phone%20Desktop/solution.py) |
 | 2008A | [Sakurako's Exam](https://codeforces.com/contest/2008/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2008/A%20-%20Sakurako's%20Exam/solution.py) |
 | 2072A | [New World, New Me, New Array](https://codeforces.com/contest/2072/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2072/A%20-%20New%20World%2C%20New%20Me%2C%20New%20Array/solution.py) |
 | 2253A | [The Best Card](https://codeforces.com/contest/2253/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2253/A%20-%20The%20Best%20Card/solution.txt) |
+| 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2266/B%20-%20Three%20Piles/solution.txt) |
 | 2267A | [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2267/A%20-%20Turn%20Into%20a%20Palindrome/solution.py) |
+| 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.txt) |
+| 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.txt) |
 
 ### implementation
 
@@ -86,14 +126,22 @@
 | 344A | [Magnets](https://codeforces.com/contest/344/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/344/A%20-%20Magnets/solution.txt) |
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.txt) |
 | 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.cpp) |
+| 791A | [Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/791/A%20-%20Bear%20and%20Big%20Brother/solution.cpp) |
 | 1772A | [A+B?](https://codeforces.com/contest/1772/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1772/A%20-%20A%2BB%3F/solution.txt) |
 | 1772B | [Matrix Rotation](https://codeforces.com/contest/1772/problem/B) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1772/B%20-%20Matrix%20Rotation/solution.txt) |
+| 1845A | [Forbidden Integer](https://codeforces.com/contest/1845/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1845/A%20-%20Forbidden%20Integer/solution.txt) |
+| 1846A | [Rudolph and Cut the Rope ](https://codeforces.com/contest/1846/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1846/A%20-%20Rudolph%20and%20Cut%20the%20Rope%20/solution.cpp) |
+| 1873C | [Target Practice](https://codeforces.com/contest/1873/problem/C) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1873/C%20-%20Target%20Practice/solution.txt) |
+| 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.txt) |
 | 2000A | [Primary Task](https://codeforces.com/contest/2000/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2000/A%20-%20Primary%20Task/solution.py) |
 | 2033A | [Sakurako and Kosuke](https://codeforces.com/contest/2033/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2033/A%20-%20Sakurako%20and%20Kosuke/solution.py) |
 | 2050A | [Line Breaks](https://codeforces.com/contest/2050/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2050/A%20-%20Line%20Breaks/solution.txt) |
 | 2072A | [New World, New Me, New Array](https://codeforces.com/contest/2072/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2072/A%20-%20New%20World%2C%20New%20Me%2C%20New%20Array/solution.py) |
 | 2074A | [Draw a Square](https://codeforces.com/contest/2074/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2074/A%20-%20Draw%20a%20Square/solution.py) |
+| 2260A | [Monocarp's Contest](https://codeforces.com/contest/2260/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2260/A%20-%20Monocarp's%20Contest/solution.txt) |
+| 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.txt) |
 | 2275A | [In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2275/A%20-%20In%20Search%20of%20Convenience/solution.txt) |
+| 2275B | [Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2275/B%20-%20Did%20Not%20Go%20to%20Print/solution.txt) |
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.txt) |
 | 2290A | [Three Piles](https://codeforces.com/contest/2290/problem/A) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2290/A%20-%20Three%20Piles/solution.txt) |
 | 2290B | [Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2290/B%20-%20Stubborn%20Pen/solution.txt) |
@@ -106,7 +154,22 @@
 | 124A | [The number of positions](https://codeforces.com/contest/124/problem/A) | 1000 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/124/A%20-%20The%20number%20of%20positions/solution.py) |
 | 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.txt) |
 | 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.cpp) |
+| 1328A | [Divisibility Problem](https://codeforces.com/contest/1328/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1328/A%20-%20Divisibility%20Problem/solution.txt) |
+| 1472A | [Cards for Friends](https://codeforces.com/contest/1472/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1472/A%20-%20Cards%20for%20Friends/solution.cpp) |
 | 1729A | [Two Elevators](https://codeforces.com/contest/1729/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/1729/A%20-%20Two%20Elevators/solution.py) |
+| 1834A | [Unit Array](https://codeforces.com/contest/1834/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1834/A%20-%20Unit%20Array/solution.txt) |
+| 1837A | [Grasshopper on a Line](https://codeforces.com/contest/1837/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1837/A%20-%20Grasshopper%20on%20a%20Line/solution.txt) |
+| 1845A | [Forbidden Integer](https://codeforces.com/contest/1845/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1845/A%20-%20Forbidden%20Integer/solution.txt) |
+| 1846A | [Rudolph and Cut the Rope ](https://codeforces.com/contest/1846/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1846/A%20-%20Rudolph%20and%20Cut%20the%20Rope%20/solution.cpp) |
+| 1853A | [Desorting](https://codeforces.com/contest/1853/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1853/A%20-%20Desorting/solution.txt) |
+| 1857A | [Array Coloring](https://codeforces.com/contest/1857/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1857/A%20-%20Array%20Coloring/solution.txt) |
+| 1858A | [Buttons](https://codeforces.com/contest/1858/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1858/A%20-%20Buttons/solution.cpp) |
+| 1859A | [United We Stand](https://codeforces.com/contest/1859/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1859/A%20-%20United%20We%20Stand/solution.txt) |
+| 1866A | [Ambitious Kid](https://codeforces.com/contest/1866/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1866/A%20-%20Ambitious%20Kid/solution.txt) |
+| 1873C | [Target Practice](https://codeforces.com/contest/1873/problem/C) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1873/C%20-%20Target%20Practice/solution.txt) |
+| 1877A | [Goals of Victory](https://codeforces.com/contest/1877/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1877/A%20-%20Goals%20of%20Victory/solution.txt) |
+| 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.txt) |
+| 1901A | [Line Trip](https://codeforces.com/contest/1901/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1901/A%20-%20Line%20Trip/solution.txt) |
 | 1955A | [Yogurt Sale](https://codeforces.com/contest/1955/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/1955/A%20-%20Yogurt%20Sale/solution.py) |
 | 1968A | [Maximize?](https://codeforces.com/contest/1968/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1968/A%20-%20Maximize%3F/solution.txt) |
 | 1974A | [Phone Desktop](https://codeforces.com/contest/1974/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/1974/A%20-%20Phone%20Desktop/solution.py) |
@@ -118,27 +181,42 @@
 | 2072A | [New World, New Me, New Array](https://codeforces.com/contest/2072/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2072/A%20-%20New%20World%2C%20New%20Me%2C%20New%20Array/solution.py) |
 | 2093A | [Ideal Generator](https://codeforces.com/contest/2093/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2093/A%20-%20Ideal%20Generator/solution.py) |
 | 2253A | [The Best Card](https://codeforces.com/contest/2253/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2253/A%20-%20The%20Best%20Card/solution.txt) |
+| 2257B | [Gigantomachy](https://codeforces.com/contest/2257/problem/B) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2257/B%20-%20Gigantomachy/solution.txt) |
+| 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2266/B%20-%20Three%20Piles/solution.txt) |
+| 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.txt) |
+| 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.txt) |
+| 2289A | [Problem from Dolgoderevenskoye](https://codeforces.com/contest/2289/problem/A) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2289/A%20-%20Problem%20from%20Dolgoderevenskoye/solution.txt) |
 | 2290A | [Three Piles](https://codeforces.com/contest/2290/problem/A) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2290/A%20-%20Three%20Piles/solution.txt) |
 
 ### number theory
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1845A | [Forbidden Integer](https://codeforces.com/contest/1845/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1845/A%20-%20Forbidden%20Integer/solution.txt) |
+| 1859A | [United We Stand](https://codeforces.com/contest/1859/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1859/A%20-%20United%20We%20Stand/solution.txt) |
+| 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.txt) |
 | 1968A | [Maximize?](https://codeforces.com/contest/1968/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1968/A%20-%20Maximize%3F/solution.txt) |
 | 2253A | [The Best Card](https://codeforces.com/contest/2253/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2253/A%20-%20The%20Best%20Card/solution.txt) |
+| 2289A | [Problem from Dolgoderevenskoye](https://codeforces.com/contest/2289/problem/A) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2289/A%20-%20Problem%20from%20Dolgoderevenskoye/solution.txt) |
 
 ### sortings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.txt) |
+| 1896A | [Jagged Swaps](https://codeforces.com/contest/1896/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1896/A%20-%20Jagged%20Swaps/solution.txt) |
+| 1903A | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1903/A%20-%20Halloumi%20Boxes/solution.txt) |
 | 1986A | [X Axis](https://codeforces.com/contest/1986/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/1986/A%20-%20X%20Axis/solution.py) |
+| 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.txt) |
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.txt) |
+| 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.txt) |
 
 ### strings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1881A | [Don't Try to Count](https://codeforces.com/contest/1881/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1881/A%20-%20Don't%20Try%20to%20Count/solution.txt) |
+| 1900A | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1900/A%20-%20Cover%20in%20Water/solution.txt) |
 | 2000A | [Primary Task](https://codeforces.com/contest/2000/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2000/A%20-%20Primary%20Task/solution.py) |
 | 2267A | [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/2267/A%20-%20Turn%20Into%20a%20Palindrome/solution.py) |
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.txt) |
@@ -149,6 +227,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1996A | [Legs](https://codeforces.com/contest/1996/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/1996/A%20-%20Legs/solution.py) |
+
+### two pointers
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.txt) |
 
 ---
 
