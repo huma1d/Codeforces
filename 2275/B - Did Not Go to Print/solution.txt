@@ -1,0 +1,24 @@
+t = int(input())
+for _ in range(t):
+    n = int(input())
+    s = input()
+    c = [0]*n
+    x = []
+    z = []
+    for i in range(n):
+        if s[i] == "1":
+            x.append(i+1)
+            # print(c,"a")
+            # print(x,"b")
+        elif s[i] == "2":
+            if len(x) > 0:
+                # print(c,"c")
+                # print(x,"d")
+                x.pop()
+                z.append(i+1)
+                
+                
+    x = x + z
+    x.sort()
+    print(len(x))
+    print(*x)
