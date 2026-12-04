@@ -1,0 +1,12 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    l=list(map(int, input().split()))
+    a=l.count(-1)
+    b=n-a
+    c=0
+    while a>b or a%2!=0:
+        a-=1
+        b+=1
+        c+=1
+    print(c)
