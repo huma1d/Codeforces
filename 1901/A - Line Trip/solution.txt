@@ -1,0 +1,8 @@
+for i in range(int(input())):
+    n,x=map(int,input().split())
+    l=list(map(int,input().split()))
+    l2=[l[0]]
+    for j in range(n-1):
+        l2.append(l[j+1]-l[j])
+    l2.append((x-l[-1])*2)
+    print(max(l2))
