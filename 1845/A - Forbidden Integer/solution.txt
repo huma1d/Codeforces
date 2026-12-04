@@ -1,0 +1,21 @@
+t = int(input())
+ 
+for _ in range(t):
+    n, k, x = map(int, input().split())
+    if x != 1:
+        print("YES")
+        print(n)
+        print(*([1] * n))
+    elif k == 1 or (k == 2 and n % 2 == 1):
+        print("NO")
+    else:
+        print("YES")
+        if n % 2 == 0:
+            m = n // 2
+            print(m)
+            print(*([2] * m))
+        else:
+            m = (n - 3) // 2 + 1
+            ans = [3] + [2] * ((n - 3) // 2)
+            print(m)
+            print(*ans)
