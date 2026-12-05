@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 62 | 16 |
+| 63 | 16 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (1)
+- [Uncategorized](#uncategorized) (2)
 - [binary search](#binary-search) (1)
 - [brute force](#brute-force) (9)
 - [constructive algorithms](#constructive-algorithms) (13)
@@ -36,6 +36,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/2294/A%20-%20Domino%20String/solution.txt) |
+| 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/2294/B%20-%20Koshary%20II/solution.txt) |
 
 ### binary search
 
