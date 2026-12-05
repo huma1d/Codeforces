@@ -6,12 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 60 | 15 |
+| 62 | 16 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [Uncategorized](#uncategorized) (1)
 - [binary search](#binary-search) (1)
 - [brute force](#brute-force) (9)
 - [constructive algorithms](#constructive-algorithms) (13)
@@ -19,9 +20,9 @@
 - [dp](#dp) (1)
 - [games](#games) (3)
 - [geometry](#geometry) (3)
-- [greedy](#greedy) (17)
+- [greedy](#greedy) (18)
 - [implementation](#implementation) (23)
-- [math](#math) (37)
+- [math](#math) (38)
 - [number theory](#number-theory) (6)
 - [sortings](#sortings) (7)
 - [strings](#strings) (6)
@@ -29,6 +30,12 @@
 - [two pointers](#two-pointers) (1)
 
 ---
+
+### Uncategorized
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/2294/A%20-%20Domino%20String/solution.txt) |
 
 ### binary search
 
@@ -100,6 +107,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/50/A%20-%20Domino%20piling/solution.cpp) |
 | 1472A | [Cards for Friends](https://codeforces.com/contest/1472/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1472/A%20-%20Cards%20for%20Friends/solution.cpp) |
 | 1834A | [Unit Array](https://codeforces.com/contest/1834/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1834/A%20-%20Unit%20Array/solution.txt) |
 | 1853A | [Desorting](https://codeforces.com/contest/1853/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1853/A%20-%20Desorting/solution.txt) |
@@ -151,6 +159,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/4/A%20-%20Watermelon/solution.py) |
+| 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/50/A%20-%20Domino%20piling/solution.cpp) |
 | 124A | [The number of positions](https://codeforces.com/contest/124/problem/A) | 1000 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/124/A%20-%20The%20number%20of%20positions/solution.py) |
 | 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.txt) |
 | 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.cpp) |
