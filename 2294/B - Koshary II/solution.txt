@@ -1,0 +1,7 @@
+t=int(input())
+for _ in range(t):
+    x,k=map(int, input().split())
+    if k+k//2<=x<=3*k-k//2:
+        print("YES")
+    else:
+        print("NO")
