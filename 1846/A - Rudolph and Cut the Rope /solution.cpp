@@ -1,26 +1,16 @@
 #include <iostream>
-#include <vector>
 using namespace std;
- 
-int main() {
-    int t;
-    cin >> t;
-    for(int tc = 0; tc < t; tc++){
-        int n, cnt;
-        cnt = 0;
-        vector<int> arr1, arr2;
-        cin >> n;
-        for(int i = 0; i < n; i++){
-            int x, y;
-            cin >> x >> y;
-            arr1.push_back(x);
-            arr2.push_back(y);
-        }
-        for(int i = 0; i < n; i++){
-            if (arr1[i] > arr2[i]){
-                cnt++;
+int main(){
+    int t;cin >> t;
+    while(t--){
+        int n;cin >> n;
+        int c=0;
+        for(int i=0;i<n;i++){
+            int a,b;cin >> a >> b;
+            if(a>b){
+                c+=1;
             }
         }
-        cout << cnt << endl;
+        cout << c << endl;
     }
 }
