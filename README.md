@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 64 | 16 |
+| 65 | 17 |
 
 ---
 
@@ -22,8 +22,9 @@
 - [geometry](#geometry) (3)
 - [greedy](#greedy) (18)
 - [implementation](#implementation) (24)
-- [math](#math) (39)
+- [math](#math) (40)
 - [number theory](#number-theory) (6)
+- [probabilities](#probabilities) (1)
 - [sortings](#sortings) (7)
 - [strings](#strings) (6)
 - [ternary search](#ternary-search) (1)
@@ -163,6 +164,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/4/A%20-%20Watermelon/solution.py) |
+| 9A | [Die Roll](https://codeforces.com/contest/9/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/9/A%20-%20Die%20Roll/solution.cpp) |
 | 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/50/A%20-%20Domino%20piling/solution.cpp) |
 | 124A | [The number of positions](https://codeforces.com/contest/124/problem/A) | 1000 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/124/A%20-%20The%20number%20of%20positions/solution.py) |
 | 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.txt) |
@@ -212,6 +214,12 @@
 | 1968A | [Maximize?](https://codeforces.com/contest/1968/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1968/A%20-%20Maximize%3F/solution.txt) |
 | 2253A | [The Best Card](https://codeforces.com/contest/2253/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2253/A%20-%20The%20Best%20Card/solution.txt) |
 | 2289A | [Problem from Dolgoderevenskoye](https://codeforces.com/contest/2289/problem/A) | Unrated | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/2289/A%20-%20Problem%20from%20Dolgoderevenskoye/solution.txt) |
+
+### probabilities
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 9A | [Die Roll](https://codeforces.com/contest/9/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/9/A%20-%20Die%20Roll/solution.cpp) |
 
 ### sortings
 
