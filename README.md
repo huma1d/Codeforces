@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 71 | 17 |
+| 72 | 17 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (3)
+- [Uncategorized](#uncategorized) (4)
 - [binary search](#binary-search) (2)
 - [brute force](#brute-force) (11)
 - [constructive algorithms](#constructive-algorithms) (13)
@@ -39,6 +39,7 @@
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/2294/A%20-%20Domino%20String/solution.txt) |
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/2294/B%20-%20Koshary%20II/solution.txt) |
 | 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.txt) |
+| 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.txt) |
 
 ### binary search
 
