@@ -1,0 +1,14 @@
+n=int(input())
+for _ in range(n):
+    s=input()
+    if s[-1]=="L":
+        print(-1)
+    else:
+        c=1
+        for i in s[::-1]:
+            if i=="S":
+                c=c*2+1
+            else:
+                c+=1
+        print(c)
+ 
