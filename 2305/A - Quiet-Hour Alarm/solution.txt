@@ -1,0 +1,12 @@
+t=int(input())
+for _ in range(t):
+    a,d,l,r,k=map(int,input().split())
+    i=0
+    while i!=k:
+        if a>=l and a<=r:
+            a=r+1
+            continue
+        else:
+            a+=d
+            i+=1
+    print(a-d)
