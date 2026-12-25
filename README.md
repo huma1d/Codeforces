@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 77 | 18 |
+| 79 | 18 |
 
 ---
 
@@ -18,12 +18,12 @@
 - [brute force](#brute-force) (12)
 - [constructive algorithms](#constructive-algorithms) (13)
 - [data structures](#data-structures) (1)
-- [dp](#dp) (1)
+- [dp](#dp) (2)
 - [games](#games) (3)
 - [geometry](#geometry) (4)
-- [greedy](#greedy) (21)
-- [implementation](#implementation) (29)
-- [math](#math) (44)
+- [greedy](#greedy) (22)
+- [implementation](#implementation) (30)
+- [math](#math) (45)
 - [number theory](#number-theory) (6)
 - [probabilities](#probabilities) (1)
 - [sortings](#sortings) (9)
@@ -102,6 +102,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 433B | [Kuriyama Mirai's Stones](https://codeforces.com/contest/433/problem/B) | 1200 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/433/B%20-%20Kuriyama%20Mirai's%20Stones/solution.txt) |
+| 1472B | [Fair Division](https://codeforces.com/contest/1472/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1472/B%20-%20Fair%20Division/solution.cpp) |
 
 ### games
 
@@ -128,6 +129,7 @@
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.cpp) |
 | 990B | [Micro-World](https://codeforces.com/contest/990/problem/B) | 1200 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/990/B%20-%20Micro-World/solution.txt) |
 | 1472A | [Cards for Friends](https://codeforces.com/contest/1472/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1472/A%20-%20Cards%20for%20Friends/solution.cpp) |
+| 1472B | [Fair Division](https://codeforces.com/contest/1472/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1472/B%20-%20Fair%20Division/solution.cpp) |
 | 1806A | [Walking Master](https://codeforces.com/contest/1806/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1806/A%20-%20Walking%20Master/solution.cpp) |
 | 1834A | [Unit Array](https://codeforces.com/contest/1834/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1834/A%20-%20Unit%20Array/solution.txt) |
 | 1853A | [Desorting](https://codeforces.com/contest/1853/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1853/A%20-%20Desorting/solution.txt) |
@@ -160,6 +162,7 @@
 | 750A | [New Year and Hurry](https://codeforces.com/contest/750/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/750/A%20-%20New%20Year%20and%20Hurry/solution.cpp) |
 | 791A | [Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/791/A%20-%20Bear%20and%20Big%20Brother/solution.cpp) |
 | 796A | [Buying A House](https://codeforces.com/contest/796/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/796/A%20-%20Buying%20A%20House/solution.txt) |
+| 1560A | [Dislike of Threes](https://codeforces.com/contest/1560/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1560/A%20-%20Dislike%20of%20Threes/solution.cpp) |
 | 1772A | [A+B?](https://codeforces.com/contest/1772/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1772/A%20-%20A%2BB%3F/solution.txt) |
 | 1772B | [Matrix Rotation](https://codeforces.com/contest/1772/problem/B) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1772/B%20-%20Matrix%20Rotation/solution.txt) |
 | 1814A | [Coins](https://codeforces.com/contest/1814/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1814/A%20-%20Coins/solution.cpp) |
@@ -195,6 +198,7 @@
 | 1154A | [Restoring Three Numbers](https://codeforces.com/contest/1154/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1154/A%20-%20Restoring%20Three%20Numbers/solution.txt) |
 | 1328A | [Divisibility Problem](https://codeforces.com/contest/1328/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1328/A%20-%20Divisibility%20Problem/solution.txt) |
 | 1472A | [Cards for Friends](https://codeforces.com/contest/1472/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1472/A%20-%20Cards%20for%20Friends/solution.cpp) |
+| 1472B | [Fair Division](https://codeforces.com/contest/1472/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1472/B%20-%20Fair%20Division/solution.cpp) |
 | 1729A | [Two Elevators](https://codeforces.com/contest/1729/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/1729/A%20-%20Two%20Elevators/solution.py) |
 | 1806A | [Walking Master](https://codeforces.com/contest/1806/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1806/A%20-%20Walking%20Master/solution.cpp) |
 | 1814A | [Coins](https://codeforces.com/contest/1814/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1814/A%20-%20Coins/solution.cpp) |
