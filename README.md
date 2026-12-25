@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 79 | 18 |
+| 80 | 18 |
 
 ---
 
@@ -22,7 +22,7 @@
 - [games](#games) (3)
 - [geometry](#geometry) (4)
 - [greedy](#greedy) (22)
-- [implementation](#implementation) (30)
+- [implementation](#implementation) (31)
 - [math](#math) (45)
 - [number theory](#number-theory) (6)
 - [probabilities](#probabilities) (1)
@@ -153,6 +153,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 41A | [Translation](https://codeforces.com/contest/41/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/41/A%20-%20Translation/solution.txt) |
+| 110A | [Nearly Lucky Number](https://codeforces.com/contest/110/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/110/A%20-%20Nearly%20Lucky%20Number/solution.cpp) |
 | 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.txt) |
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.cpp) |
 | 344A | [Magnets](https://codeforces.com/contest/344/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/344/A%20-%20Magnets/solution.txt) |
