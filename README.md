@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 88 | 18 |
+| 89 | 18 |
 
 ---
 
@@ -23,8 +23,8 @@
 - [geometry](#geometry) (4)
 - [greedy](#greedy) (25)
 - [implementation](#implementation) (35)
-- [math](#math) (46)
-- [number theory](#number-theory) (7)
+- [math](#math) (47)
+- [number theory](#number-theory) (8)
 - [probabilities](#probabilities) (1)
 - [sortings](#sortings) (10)
 - [strings](#strings) (9)
@@ -209,6 +209,7 @@
 | 1328A | [Divisibility Problem](https://codeforces.com/contest/1328/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1328/A%20-%20Divisibility%20Problem/solution.txt) |
 | 1472A | [Cards for Friends](https://codeforces.com/contest/1472/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1472/A%20-%20Cards%20for%20Friends/solution.cpp) |
 | 1472B | [Fair Division](https://codeforces.com/contest/1472/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1472/B%20-%20Fair%20Division/solution.cpp) |
+| 1475A | [Odd Divisor](https://codeforces.com/contest/1475/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1475/A%20-%20Odd%20Divisor/solution.cpp) |
 | 1729A | [Two Elevators](https://codeforces.com/contest/1729/problem/A) | 800 | [Python 3](https://github.com/huma1d/Codeforces/blob/HEAD/1729/A%20-%20Two%20Elevators/solution.py) |
 | 1806A | [Walking Master](https://codeforces.com/contest/1806/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1806/A%20-%20Walking%20Master/solution.cpp) |
 | 1814A | [Coins](https://codeforces.com/contest/1814/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1814/A%20-%20Coins/solution.cpp) |
@@ -249,6 +250,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 122A | [Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/122/A%20-%20Lucky%20Division/solution.cpp) |
+| 1475A | [Odd Divisor](https://codeforces.com/contest/1475/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/1475/A%20-%20Odd%20Divisor/solution.cpp) |
 | 1845A | [Forbidden Integer](https://codeforces.com/contest/1845/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1845/A%20-%20Forbidden%20Integer/solution.txt) |
 | 1859A | [United We Stand](https://codeforces.com/contest/1859/problem/A) | 800 | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/1859/A%20-%20United%20We%20Stand/solution.txt) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [PyPy 3](https://github.com/huma1d/Codeforces/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.txt) |
