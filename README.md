@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 89 | 18 |
+| 91 | 18 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (5)
+- [Uncategorized](#uncategorized) (7)
 - [binary search](#binary-search) (2)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (14)
@@ -39,6 +39,8 @@
 |---|---------|------------|----------|
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/2294/A%20-%20Domino%20String/solution.txt) |
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/2294/B%20-%20Koshary%20II/solution.txt) |
+| 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.txt) |
+| 2301B | [Eating Contest](https://codeforces.com/contest/2301/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/huma1d/Codeforces/blob/HEAD/2301/B%20-%20Eating%20Contest/solution.cpp) |
 | 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.txt) |
 | 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.txt) |
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [PyPy 3-64](https://github.com/huma1d/Codeforces/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.txt) |
