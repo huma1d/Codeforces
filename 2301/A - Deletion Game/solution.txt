@@ -1,0 +1,16 @@
+t=int(input())
+for _ in range(t):
+    n=int(input())
+    l=list(map(int, input().split()))
+    c=0
+    for i in range(n):
+        f=False
+        for j in range(i):
+            for k in range(j,i):
+                if l[j]+l[k]==l[i]:
+                    c+=1
+                    f=True
+                    break
+            if f:
+                break
+    print(c)
