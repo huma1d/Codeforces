@@ -1,0 +1,25 @@
+t=int(input())
+for _ in range(t):
+    m,a,b,c=map(int,input().split())
+    # if a+b+c==2*m:
+    #     if a<=m and b<=m and m-(a+b)>=c:
+    #         print(a+b+c)
+    #     else:
+    #         p
+    # fm=m-a
+    # bm=m-b
+    # if fm<0:
+    #     if bm<0:
+    #         print((a-abs(fm))+(b-abs(bm)))
+    #     else:
+    #         print((a-abs(fm))+(b+min(bm,c)))
+    # elif bm<0:
+    #     print((b-abs(bm))+a+min(fm,c))
+    # else:
+    #     print(a+b+min(fm,c)+min(bm,c))
+    row1=min(m,a)
+    row2=min(m,b)
+    fm=m-row1
+    bm=m-row2
+    e=min(c,fm+bm)    
+    print(row1+row2+e)
